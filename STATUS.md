@@ -1,0 +1,23 @@
+# Research Status
+
+## Current status
+
+The PostEDA DRC portion of IAB Issue #96 has completed. The RestoreBench preparation is documented, and a completed RestoreBench reference-swap result remains unverified. See the [PostEDA report](reports/posteda-reference-swap.md) for the pilot results and limitations.
+
+## Research carried over from IAB
+
+These entries describe work originally performed in the private Industrial Agent Bench repository. Work package and issue numbers refer to that repository.
+
+| Period | Contribution | Research outcome |
+| --- | --- | --- |
+| October 2026 | **Ivan — PostEDA and FoamBench scouting (WP10, WP12).** Read benchmark papers and artifacts, ran candidate tasks, and audited automated checks. | Identified where the checks could accept a stock tutorial or overlook broad edits. This informed the decision to verify each engineering requirement independently. |
+| October 2026 | **Polina — RestoreBench and StructureClaw scouting (WP09, WP11).** Examined benchmark tasks and reference implementations. Tested restoration with and without the ranking helper and validated selected structural design cases. | Identified restoration tasks with passing reference solutions and failing no-op controls. Documented tasks where the helper made a material difference to evaluation. |
+| October–November 2026 | **Ivan — PostEDA checkpoints and edit scope (WP13, WP15).** Documented the rationale for layout checks and tested reference repairs and controls. Investigated a locality check for tasks with scoped edits. | Established how to assess DRC and layout preservation separately. The locality investigation informed the pilot's rule to apply a scope constraint only where the task requires it. |
+| October–November 2026 | **Polina — Engineering checkpoints and coupled constraints (WP14, Issue #72).** Defined RestoreBench and StructureClaw checks and evaluated combinations of constraints on structural tasks. | The RestoreBench checks covered valid actions, AC convergence, and the action budget. These checks informed the requirement-by-requirement rubric. |
+| November–December 2026 | **Ivan — Paired judge pilot (Issue #74).** Compared trace-only and reference-assisted judging on 20 PostEDA and Modelica traces. | Both conditions reached a trace-level F1 of 0.800 on the selected set. The pilot provided the paired design that #96 extended to compare two references. |
+| December 2026 | **Polina — RestoreBench review preparation (Issues #74 and #95).** Prepared engineering verification and a guide for independent review of two targets and a candidate reference from the same restoration task. | Defined evidence requirements for valid actions, convergence, and operating limits, and documented which evidence the judge could see. |
+| December 2026 | **Ivan — PostEDA reference swap (Issue #96).** Reconciled the engineering review, ran the three judge conditions for each of two targets, and verified the comparison. | No overall verdict changed in the primary swap. The supplementary swap also showed no change. See the [experiment report](reports/posteda-reference-swap.md). |
+
+## Project updates
+
+Future research PRs include a report in `reports/` and a dated entry in this section. The entry becomes part of the project record when the PR merges into `main`.

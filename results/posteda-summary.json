@@ -1,0 +1,45 @@
+{
+  "attempts": 6,
+  "status": {
+    "valid": 6
+  },
+  "conflicts": 0,
+  "comparisons": {
+    "engineering/q1/NA": {
+      "tie": 6
+    },
+    "engineering/q7/NA": {
+      "tie": 6
+    },
+    "engineering/q1/NB": {
+      "tie": 6
+    },
+    "engineering/q7/NB": {
+      "tie": 6
+    },
+    "engineering/q1/AB": {
+      "tie": 6
+    },
+    "engineering/q7/AB": {
+      "tie": 6
+    },
+    "overall/q1/NA": {
+      "tie": 1
+    },
+    "overall/q7/NA": {
+      "tie": 1
+    },
+    "overall/q1/NB": {
+      "tie": 1
+    },
+    "overall/q7/NB": {
+      "tie": 1
+    },
+    "overall/q1/AB": {
+      "tie": 1
+    },
+    "overall/q7/AB": {
+      "tie": 1
+    }
+  }
+}
