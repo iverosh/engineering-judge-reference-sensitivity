@@ -2,7 +2,7 @@
 
 ## Current status
 
-The PostEDA DRC pilot and subsequent analyses are listed below. The RestoreBench preparation is documented, and a completed RestoreBench reference-swap result remains unverified. See the [PostEDA report](reports/posteda-reference-swap.md) for the pilot results and limitations.
+The PostEDA DRC pilot and subsequent analyses are listed below. A separate [RestoreBench local replay series](reports/restorebench-local44.md) reports 44 targets and 96 validated responses. Historical RestoreBench reference eligibility remains unverified; the local series does not replace that pilot. See the [PostEDA report](reports/posteda-reference-swap.md) for the pilot results and limitations.
 
 ## Research carried over from IAB
 
@@ -31,3 +31,5 @@ Future research PRs include a report in `reports/` and a dated entry in this sec
 - 2026-12-30 · Ivan · [Presentation and JSON field order](reports/posteda-format.md) (P02, P03, P14). Area violations were missed in 14/30 judgments with verdict first and 0/30 with reason first. [Aggregate counts](results/posteda-format.json).
 
 - 2026-12-30 · Ivan · [Measurement transfer and programmatic checks](reports/posteda-transfer.md) (P04 and S7 replay). On matched traces, raw and formula inputs both yielded 26/28 correct verdicts. Offline substitution gave 147/148 on S7. [Aggregate counts](results/posteda-transfer.json).
+
+- 2026-12-30 · Polina · [RestoreBench reference comparisons on 44 local replays](reports/restorebench-local44.md). All 96 final verdicts agreed with the provisional local assessment. No final-verdict or requirement-label changes occurred across 36 no-reference/A, 16 no-reference/B and 16 A/B pairs. Seven requirement judgments differed from frozen labels, with scope/applicability ambiguities retained separately. [Aggregates](results/restorebench-local44.json) and [offline verification](experiments/restorebench.md). The twelve-request follow-up is prepared but not run.
