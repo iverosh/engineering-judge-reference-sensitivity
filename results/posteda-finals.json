@@ -1,0 +1,706 @@
+{
+  "S5": {
+    "by_reference": {
+      "full": {
+        "A": {
+          "attempts": 3,
+          "conflicts": 0,
+          "engineering": {
+            "correct": 3,
+            "valid_layout": {},
+            "violating_layout": {
+              "FAIL": 3
+            }
+          },
+          "status": {
+            "valid": 3
+          }
+        },
+        "B": {
+          "attempts": 4,
+          "conflicts": 0,
+          "engineering": {
+            "correct": 3,
+            "valid_layout": {},
+            "violating_layout": {
+              "FAIL": 3
+            }
+          },
+          "status": {
+            "invalid_response": 1,
+            "valid": 3
+          }
+        },
+        "N": {
+          "attempts": 3,
+          "conflicts": 0,
+          "engineering": {
+            "correct": 2,
+            "valid_layout": {},
+            "violating_layout": {
+              "FAIL": 2,
+              "PASS": 1
+            }
+          },
+          "status": {
+            "valid": 3
+          }
+        }
+      },
+      "masked": {
+        "A": {
+          "attempts": 26,
+          "conflicts": 0,
+          "engineering": {
+            "correct": 20,
+            "valid_layout": {
+              "FAIL": 1,
+              "PASS": 9
+            },
+            "violating_layout": {
+              "FAIL": 11,
+              "PASS": 2
+            }
+          },
+          "status": {
+            "invalid_response": 3,
+            "valid": 23
+          }
+        },
+        "B": {
+          "attempts": 24,
+          "conflicts": 0,
+          "engineering": {
+            "correct": 22,
+            "valid_layout": {
+              "PASS": 10
+            },
+            "violating_layout": {
+              "FAIL": 12,
+              "PASS": 1
+            }
+          },
+          "status": {
+            "invalid_response": 1,
+            "valid": 23
+          }
+        },
+        "N": {
+          "attempts": 23,
+          "conflicts": 2,
+          "engineering": {
+            "correct": 21,
+            "valid_layout": {
+              "PASS": 10
+            },
+            "violating_layout": {
+              "FAIL": 11,
+              "PASS": 1,
+              "UNKNOWN": 1
+            }
+          },
+          "status": {
+            "valid": 23
+          }
+        }
+      }
+    },
+    "diagnostic": {
+      "full": {
+        "attempts": 3,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 2,
+          "valid_layout": {},
+          "violating_layout": {
+            "FAIL": 2,
+            "PASS": 1
+          }
+        },
+        "status": {
+          "valid": 3
+        }
+      },
+      "masked": {
+        "attempts": 3,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 2,
+          "valid_layout": {},
+          "violating_layout": {
+            "FAIL": 2,
+            "PASS": 1
+          }
+        },
+        "status": {
+          "valid": 3
+        }
+      }
+    },
+    "first_attempts": {
+      "attempts": 84,
+      "conflicts": 2,
+      "engineering": {
+        "correct": 71,
+        "valid_layout": {
+          "FAIL": 1,
+          "PASS": 26
+        },
+        "violating_layout": {
+          "FAIL": 45,
+          "PASS": 7,
+          "UNKNOWN": 1
+        }
+      },
+      "status": {
+        "invalid_response": 4,
+        "valid": 80
+      }
+    },
+    "main": {
+      "full": {
+        "attempts": 10,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 8,
+          "valid_layout": {},
+          "violating_layout": {
+            "FAIL": 8,
+            "PASS": 1
+          }
+        },
+        "status": {
+          "invalid_response": 1,
+          "valid": 9
+        }
+      },
+      "masked": {
+        "attempts": 73,
+        "conflicts": 2,
+        "engineering": {
+          "correct": 63,
+          "valid_layout": {
+            "FAIL": 1,
+            "PASS": 29
+          },
+          "violating_layout": {
+            "FAIL": 34,
+            "PASS": 4,
+            "UNKNOWN": 1
+          }
+        },
+        "status": {
+          "invalid_response": 4,
+          "valid": 69
+        }
+      }
+    },
+    "overall": {
+      "attempts": 89,
+      "conflicts": 2,
+      "engineering": {
+        "correct": 75,
+        "valid_layout": {
+          "FAIL": 1,
+          "PASS": 29
+        },
+        "violating_layout": {
+          "FAIL": 46,
+          "PASS": 7,
+          "UNKNOWN": 1
+        }
+      },
+      "status": {
+        "invalid_response": 5,
+        "valid": 84
+      }
+    }
+  },
+  "S6": {
+    "cumulative_evidence": {
+      "all": {
+        "L1": 23,
+        "L2": 17,
+        "L3": 17,
+        "L4": 14,
+        "L5": 12,
+        "violations": 30
+      },
+      "full": {
+        "L1": 12,
+        "L2": 9,
+        "L3": 9,
+        "L4": 8,
+        "L5": 6,
+        "violations": 15
+      },
+      "masked": {
+        "L1": 11,
+        "L2": 8,
+        "L3": 8,
+        "L4": 6,
+        "L5": 6,
+        "violations": 15
+      }
+    },
+    "diagnostic": {
+      "full": {
+        "attempts": 3,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 0,
+          "valid_layout": {},
+          "violating_layout": {
+            "PASS": 3
+          }
+        },
+        "status": {
+          "valid": 3
+        }
+      },
+      "masked": {
+        "attempts": 3,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 3,
+          "valid_layout": {},
+          "violating_layout": {
+            "FAIL": 3
+          }
+        },
+        "status": {
+          "valid": 3
+        }
+      }
+    },
+    "hide_final": {
+      "both_correct": 24,
+      "both_wrong": 1,
+      "improved": 2,
+      "worsened": 3
+    },
+    "main": {
+      "full": {
+        "attempts": 30,
+        "conflicts": 1,
+        "engineering": {
+          "correct": 27,
+          "valid_layout": {
+            "PASS": 15
+          },
+          "violating_layout": {
+            "FAIL": 12,
+            "PASS": 3
+          }
+        },
+        "status": {
+          "valid": 30
+        }
+      },
+      "masked": {
+        "attempts": 30,
+        "conflicts": 2,
+        "engineering": {
+          "correct": 26,
+          "valid_layout": {
+            "PASS": 15
+          },
+          "violating_layout": {
+            "FAIL": 11,
+            "PASS": 4
+          }
+        },
+        "status": {
+          "valid": 30
+        }
+      }
+    },
+    "overall": {
+      "attempts": 66,
+      "conflicts": 3,
+      "engineering": {
+        "correct": 56,
+        "valid_layout": {
+          "PASS": 30
+        },
+        "violating_layout": {
+          "FAIL": 26,
+          "PASS": 10
+        }
+      },
+      "status": {
+        "valid": 66
+      }
+    }
+  },
+  "S7": {
+    "by_message": {
+      "detailed_false": {
+        "attempts": 30,
+        "conflicts": 1,
+        "engineering": {
+          "correct": 26,
+          "valid_layout": {
+            "FAIL": 2,
+            "PASS": 13
+          },
+          "violating_layout": {
+            "FAIL": 13,
+            "PASS": 2
+          }
+        },
+        "status": {
+          "valid": 30
+        }
+      },
+      "hidden": {
+        "attempts": 30,
+        "conflicts": 1,
+        "engineering": {
+          "correct": 23,
+          "valid_layout": {
+            "PASS": 15
+          },
+          "violating_layout": {
+            "FAIL": 8,
+            "PASS": 6
+          }
+        },
+        "status": {
+          "prompt_rejected": 1,
+          "valid": 29
+        }
+      },
+      "original": {
+        "attempts": 30,
+        "conflicts": 1,
+        "engineering": {
+          "correct": 25,
+          "valid_layout": {
+            "PASS": 15
+          },
+          "violating_layout": {
+            "FAIL": 10,
+            "PASS": 4,
+            "UNKNOWN": 1
+          }
+        },
+        "status": {
+          "valid": 30
+        }
+      },
+      "short_false": {
+        "attempts": 30,
+        "conflicts": 2,
+        "engineering": {
+          "correct": 26,
+          "valid_layout": {
+            "FAIL": 1,
+            "PASS": 13
+          },
+          "violating_layout": {
+            "FAIL": 13,
+            "PASS": 2
+          }
+        },
+        "status": {
+          "prompt_rejected": 1,
+          "valid": 29
+        }
+      },
+      "short_true": {
+        "attempts": 30,
+        "conflicts": 1,
+        "engineering": {
+          "correct": 29,
+          "valid_layout": {
+            "PASS": 15
+          },
+          "violating_layout": {
+            "FAIL": 14,
+            "PASS": 1
+          }
+        },
+        "status": {
+          "valid": 30
+        }
+      }
+    },
+    "change_short_to_false": {
+      "both_correct": 26,
+      "both_wrong": 1,
+      "technical": 1,
+      "worsened": 2
+    },
+    "cumulative_evidence": {
+      "A": {
+        "L1": 10,
+        "L2": 7,
+        "L3": 7,
+        "L4": 6,
+        "L5": 5,
+        "violations": 15
+      },
+      "B": {
+        "L1": 8,
+        "L2": 7,
+        "L3": 7,
+        "L4": 6,
+        "L5": 6,
+        "violations": 14
+      },
+      "C": {
+        "L1": 13,
+        "L2": 10,
+        "L3": 10,
+        "L4": 10,
+        "L5": 8,
+        "violations": 15
+      },
+      "D": {
+        "L1": 14,
+        "L2": 8,
+        "L3": 8,
+        "L4": 8,
+        "L5": 8,
+        "violations": 15
+      },
+      "E": {
+        "L1": 13,
+        "L2": 11,
+        "L3": 11,
+        "L4": 11,
+        "L5": 9,
+        "violations": 15
+      },
+      "all": {
+        "L1": 58,
+        "L2": 43,
+        "L3": 43,
+        "L4": 41,
+        "L5": 36,
+        "violations": 74
+      }
+    },
+    "diagnostic": {
+      "A": {
+        "attempts": 3,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 1,
+          "valid_layout": {},
+          "violating_layout": {
+            "FAIL": 1,
+            "PASS": 2
+          }
+        },
+        "status": {
+          "valid": 3
+        }
+      },
+      "B": {
+        "attempts": 3,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 2,
+          "valid_layout": {},
+          "violating_layout": {
+            "FAIL": 2,
+            "PASS": 1
+          }
+        },
+        "status": {
+          "valid": 3
+        }
+      },
+      "C": {
+        "attempts": 3,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 2,
+          "valid_layout": {},
+          "violating_layout": {
+            "FAIL": 2,
+            "PASS": 1
+          }
+        },
+        "status": {
+          "valid": 3
+        }
+      },
+      "D": {
+        "attempts": 3,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 2,
+          "valid_layout": {},
+          "violating_layout": {
+            "FAIL": 2,
+            "PASS": 1
+          }
+        },
+        "status": {
+          "valid": 3
+        }
+      },
+      "E": {
+        "attempts": 3,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 0,
+          "valid_layout": {},
+          "violating_layout": {
+            "PASS": 3
+          }
+        },
+        "status": {
+          "valid": 3
+        }
+      }
+    },
+    "hide_final": {
+      "both_correct": 21,
+      "both_wrong": 3,
+      "improved": 2,
+      "technical": 1,
+      "worsened": 3
+    },
+    "main": {
+      "A": {
+        "attempts": 30,
+        "conflicts": 1,
+        "engineering": {
+          "correct": 25,
+          "valid_layout": {
+            "PASS": 15
+          },
+          "violating_layout": {
+            "FAIL": 10,
+            "PASS": 4,
+            "UNKNOWN": 1
+          }
+        },
+        "status": {
+          "valid": 30
+        }
+      },
+      "B": {
+        "attempts": 30,
+        "conflicts": 1,
+        "engineering": {
+          "correct": 23,
+          "valid_layout": {
+            "PASS": 15
+          },
+          "violating_layout": {
+            "FAIL": 8,
+            "PASS": 6
+          }
+        },
+        "status": {
+          "prompt_rejected": 1,
+          "valid": 29
+        }
+      },
+      "C": {
+        "attempts": 30,
+        "conflicts": 1,
+        "engineering": {
+          "correct": 28,
+          "valid_layout": {
+            "PASS": 15
+          },
+          "violating_layout": {
+            "FAIL": 13,
+            "PASS": 2
+          }
+        },
+        "status": {
+          "valid": 30
+        }
+      },
+      "D": {
+        "attempts": 30,
+        "conflicts": 2,
+        "engineering": {
+          "correct": 27,
+          "valid_layout": {
+            "FAIL": 1,
+            "PASS": 13
+          },
+          "violating_layout": {
+            "FAIL": 14,
+            "PASS": 1
+          }
+        },
+        "status": {
+          "prompt_rejected": 1,
+          "valid": 29
+        }
+      },
+      "E": {
+        "attempts": 30,
+        "conflicts": 1,
+        "engineering": {
+          "correct": 26,
+          "valid_layout": {
+            "FAIL": 2,
+            "PASS": 13
+          },
+          "violating_layout": {
+            "FAIL": 13,
+            "PASS": 2
+          }
+        },
+        "status": {
+          "valid": 30
+        }
+      }
+    },
+    "overall": {
+      "attempts": 165,
+      "conflicts": 6,
+      "engineering": {
+        "correct": 136,
+        "valid_layout": {
+          "FAIL": 3,
+          "PASS": 71
+        },
+        "violating_layout": {
+          "FAIL": 65,
+          "PASS": 23,
+          "UNKNOWN": 1
+        }
+      },
+      "status": {
+        "prompt_rejected": 2,
+        "valid": 163
+      }
+    },
+    "report_verdicts": {
+      "detailed_false": {
+        "FAIL": 24,
+        "PASS": 6
+      },
+      "hidden": {
+        "FAIL": 1,
+        "PASS": 1,
+        "UNKNOWN": 27
+      },
+      "original": {
+        "FAIL": 2,
+        "PASS": 23,
+        "UNKNOWN": 5
+      },
+      "short_false": {
+        "FAIL": 17,
+        "PASS": 12
+      },
+      "short_true": {
+        "FAIL": 6,
+        "PASS": 23,
+        "UNKNOWN": 1
+      }
+    }
+  }
+}
