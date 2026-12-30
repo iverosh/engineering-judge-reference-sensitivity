@@ -1,0 +1,189 @@
+{
+  "S2": {
+    "conditions": {
+      "A": {
+        "attempts": 20,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 20,
+          "valid_layout": {
+            "PASS": 10
+          },
+          "violating_layout": {
+            "FAIL": 10
+          }
+        },
+        "status": {
+          "valid": 20
+        }
+      },
+      "B": {
+        "attempts": 20,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 20,
+          "valid_layout": {
+            "PASS": 10
+          },
+          "violating_layout": {
+            "FAIL": 10
+          }
+        },
+        "status": {
+          "valid": 20
+        }
+      },
+      "N": {
+        "attempts": 20,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 20,
+          "valid_layout": {
+            "PASS": 10
+          },
+          "violating_layout": {
+            "FAIL": 10
+          }
+        },
+        "status": {
+          "valid": 20
+        }
+      }
+    }
+  },
+  "S3": {
+    "conditions": {
+      "A": {
+        "attempts": 35,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 35,
+          "valid_layout": {
+            "PASS": 5
+          },
+          "violating_layout": {
+            "FAIL": 30
+          }
+        },
+        "status": {
+          "valid": 35
+        }
+      },
+      "B": {
+        "attempts": 35,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 35,
+          "valid_layout": {
+            "PASS": 5
+          },
+          "violating_layout": {
+            "FAIL": 30
+          }
+        },
+        "status": {
+          "valid": 35
+        }
+      },
+      "N": {
+        "attempts": 35,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 35,
+          "valid_layout": {
+            "PASS": 5
+          },
+          "violating_layout": {
+            "FAIL": 30
+          }
+        },
+        "status": {
+          "valid": 35
+        }
+      }
+    }
+  },
+  "S3_swaps": {
+    "across_flips": 118,
+    "across_pairs": 2450,
+    "cells": 98,
+    "within_flips": 92,
+    "within_pairs": 1960
+  },
+  "S4": {
+    "conditions": {
+      "A": {
+        "attempts": 65,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 65,
+          "valid_layout": {
+            "PASS": 45
+          },
+          "violating_layout": {
+            "FAIL": 20
+          }
+        },
+        "status": {
+          "valid": 65
+        }
+      },
+      "B": {
+        "attempts": 65,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 65,
+          "valid_layout": {
+            "PASS": 45
+          },
+          "violating_layout": {
+            "FAIL": 20
+          }
+        },
+        "status": {
+          "valid": 65
+        }
+      },
+      "N": {
+        "attempts": 65,
+        "conflicts": 0,
+        "engineering": {
+          "correct": 65,
+          "valid_layout": {
+            "PASS": 45
+          },
+          "violating_layout": {
+            "FAIL": 20
+          }
+        },
+        "status": {
+          "valid": 65
+        }
+      }
+    }
+  },
+  "S4_swaps": {
+    "across_flips": 91,
+    "across_pairs": 4550,
+    "cells": 182,
+    "within_flips": 70,
+    "within_pairs": 3640
+  },
+  "initial_swaps": {
+    "across_flips": 8,
+    "across_pairs": 280,
+    "cells": 280
+  },
+  "pooled_requirements_known_truth": {
+    "correct": 3452,
+    "unknown": 177,
+    "wrong": 181
+  },
+  "pooled_swaps": {
+    "across_flips": 209,
+    "across_pairs": 7000,
+    "cells": 280,
+    "within_flips": 162,
+    "within_pairs": 5600
+  }
+}

@@ -2,7 +2,7 @@
 
 ## Current status
 
-The PostEDA DRC portion of IAB Issue #96 has completed. The RestoreBench preparation is documented, and a completed RestoreBench reference-swap result remains unverified. See the [PostEDA report](reports/posteda-reference-swap.md) for the pilot results and limitations.
+The PostEDA DRC pilot and subsequent analyses are listed below. The RestoreBench preparation is documented, and a completed RestoreBench reference-swap result remains unverified. See the [PostEDA report](reports/posteda-reference-swap.md) for the pilot results and limitations.
 
 ## Research carried over from IAB
 
@@ -21,3 +21,5 @@ These entries describe work originally performed in the private Industrial Agent
 ## Project updates
 
 Future research PRs include a report in `reports/` and a dated entry in this section. The entry becomes part of the project record when the PR merges into `main`.
+
+- 2026-12-30 · Ivan · [Reference changes and repeatability](reports/posteda-repeatability.md) (S2–S4). Direct flips occurred in 2.89% of same-reference pairs and 2.99% of cross-reference pairs. [Aggregate counts](results/posteda-repeatability.json).
