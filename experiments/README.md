@@ -31,3 +31,8 @@ The follow-ups used gpt-6-luna with medium reasoning, Codex CLI 0.179.0-alpha.5.
 | S5–S7 | `python -B experiments/finals.py` | evidence.csv |
 | P01, P05, P13 | `python -B experiments/geometry.py` | criteria.csv, geometry40.csv, offset32.csv |
 | P02, P03, P14 | `python -B experiments/format.py` | None |
+| P04 and S7 replay | `python -B experiments/transfer.py` | real11.csv, replay.csv |
+
+Run all public checks with `python -B experiments/verify_all.py`. Add `--data /path/to/authorized/data` to compare each published summary with a fresh calculation from the restricted export. The ledger counts each original attempt once and excludes offline replays and smoke checks.
+
+The geometry script uses `geometry40.csv` (case, group, measured areas, area label and DRC count) and `offset32.csv` (variant, neighbor height, target layer area and DRC count). The transfer script uses `real11.csv` to identify which numerical requirements each submitted layout violated. The checks use restricted measurements and normalized records. They do not execute the EDA software or verify the source layouts from public data.

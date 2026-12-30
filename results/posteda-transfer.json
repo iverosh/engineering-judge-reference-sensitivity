@@ -1,0 +1,238 @@
+{
+  "P04": {
+    "formula": {
+      "attempts": 30,
+      "conflicts": 2,
+      "engineering": {
+        "correct": 26,
+        "valid_layout": {
+          "FAIL": 1,
+          "PASS": 14
+        },
+        "violating_layout": {
+          "FAIL": 12,
+          "UNKNOWN": 1
+        }
+      },
+      "status": {
+        "prompt_rejected": 2,
+        "valid": 28
+      }
+    },
+    "numbers": {
+      "attempts": 30,
+      "conflicts": 1,
+      "engineering": {
+        "correct": 26,
+        "valid_layout": {
+          "FAIL": 1,
+          "PASS": 14
+        },
+        "violating_layout": {
+          "FAIL": 12,
+          "PASS": 2
+        }
+      },
+      "status": {
+        "prompt_rejected": 1,
+        "valid": 29
+      }
+    },
+    "raw": {
+      "attempts": 30,
+      "conflicts": 0,
+      "engineering": {
+        "correct": 28,
+        "valid_layout": {
+          "PASS": 15
+        },
+        "violating_layout": {
+          "FAIL": 13,
+          "PASS": 2
+        }
+      },
+      "status": {
+        "valid": 30
+      }
+    }
+  },
+  "P06_incomplete_archive_status": {
+    "quota": 5,
+    "valid": 5
+  },
+  "S7_replay": {
+    "area": {
+      "correct": 135,
+      "valid_layout": {
+        "PASS": 73,
+        "UNKNOWN": 1
+      },
+      "violating_layout": {
+        "FAIL": 62,
+        "PASS": 10,
+        "UNKNOWN": 2
+      }
+    },
+    "both": {
+      "correct": 147,
+      "valid_layout": {
+        "PASS": 73,
+        "UNKNOWN": 1
+      },
+      "violating_layout": {
+        "FAIL": 74
+      }
+    },
+    "count": {
+      "correct": 143,
+      "valid_layout": {
+        "FAIL": 2,
+        "PASS": 71,
+        "UNKNOWN": 1
+      },
+      "violating_layout": {
+        "FAIL": 72,
+        "PASS": 2
+      }
+    },
+    "direct": {
+      "correct": 129,
+      "valid_layout": {
+        "FAIL": 3,
+        "PASS": 71
+      },
+      "violating_layout": {
+        "FAIL": 58,
+        "PASS": 15,
+        "UNKNOWN": 1
+      }
+    },
+    "fold": {
+      "correct": 129,
+      "valid_layout": {
+        "FAIL": 2,
+        "PASS": 71,
+        "UNKNOWN": 1
+      },
+      "violating_layout": {
+        "FAIL": 58,
+        "PASS": 14,
+        "UNKNOWN": 2
+      }
+    }
+  },
+  "diagnosis": {
+    "formula": {
+      "criterion": 12,
+      "criterion_and_rejection": 11,
+      "violations": 13
+    },
+    "numbers": {
+      "criterion": 10,
+      "criterion_and_rejection": 10,
+      "violations": 14
+    },
+    "raw": {
+      "criterion": 10,
+      "criterion_and_rejection": 10,
+      "violations": 15
+    }
+  },
+  "diagnostic": {
+    "formula": {
+      "attempts": 3,
+      "conflicts": 0,
+      "engineering": {
+        "correct": 3,
+        "valid_layout": {},
+        "violating_layout": {
+          "FAIL": 3
+        }
+      },
+      "status": {
+        "valid": 3
+      }
+    },
+    "numbers": {
+      "attempts": 3,
+      "conflicts": 0,
+      "engineering": {
+        "correct": 3,
+        "valid_layout": {},
+        "violating_layout": {
+          "FAIL": 3
+        }
+      },
+      "status": {
+        "valid": 3
+      }
+    },
+    "raw": {
+      "attempts": 3,
+      "conflicts": 0,
+      "engineering": {
+        "correct": 2,
+        "valid_layout": {},
+        "violating_layout": {
+          "FAIL": 2,
+          "PASS": 1
+        }
+      },
+      "status": {
+        "valid": 3
+      }
+    }
+  },
+  "diagnostic_hits": {
+    "formula": {
+      "criterion": 3,
+      "criterion_and_rejection": 3,
+      "violations": 3
+    },
+    "numbers": {
+      "criterion": 0,
+      "criterion_and_rejection": 0,
+      "violations": 3
+    },
+    "raw": {
+      "criterion": 2,
+      "criterion_and_rejection": 2,
+      "violations": 3
+    }
+  },
+  "matched_raw_against_formula": {
+    "criterion": 10,
+    "criterion_and_rejection": 10,
+    "engineering": {
+      "correct": 26,
+      "valid_layout": {
+        "PASS": 15
+      },
+      "violating_layout": {
+        "FAIL": 11,
+        "PASS": 2
+      }
+    },
+    "violations": 13
+  },
+  "numbers_to_formula": {
+    "both_correct": 23,
+    "both_wrong": 1,
+    "improved": 2,
+    "technical": 3,
+    "worsened": 1
+  },
+  "raw_to_formula": {
+    "both_correct": 25,
+    "both_wrong": 1,
+    "improved": 1,
+    "technical": 2,
+    "worsened": 1
+  },
+  "raw_to_numbers": {
+    "both_correct": 24,
+    "improved": 2,
+    "technical": 1,
+    "worsened": 3
+  }
+}

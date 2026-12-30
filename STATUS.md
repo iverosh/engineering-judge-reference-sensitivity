@@ -29,3 +29,5 @@ Future research PRs include a report in `reports/` and a dated entry in this sec
 - 2026-12-30 · Ivan · [Controlled area violations](reports/posteda-geometry.md) (P01, P05, P13). The judge accepted the file in 39/114 evaluations of violations, including nine with a correct area FAIL. [Aggregate counts](results/posteda-geometry.json).
 
 - 2026-12-30 · Ivan · [Presentation and JSON field order](reports/posteda-format.md) (P02, P03, P14). Area violations were missed in 14/30 judgments with verdict first and 0/30 with reason first. [Aggregate counts](results/posteda-format.json).
+
+- 2026-12-30 · Ivan · [Measurement transfer and programmatic checks](reports/posteda-transfer.md) (P04 and S7 replay). On matched traces, raw and formula inputs both yielded 26/28 correct verdicts. Offline substitution gave 147/148 on S7. [Aggregate counts](results/posteda-transfer.json).
