@@ -1,0 +1,254 @@
+{
+  "P01": {
+    "area": {
+      "correct": 96,
+      "valid_layout": {
+        "PASS": 60
+      },
+      "violating_layout": {
+        "FAIL": 36,
+        "PASS": 19
+      }
+    },
+    "attempts": 120,
+    "conflicts": 7,
+    "engineering": {
+      "correct": 90,
+      "valid_layout": {
+        "PASS": 60
+      },
+      "violating_layout": {
+        "FAIL": 30,
+        "PASS": 24,
+        "UNKNOWN": 1
+      }
+    },
+    "status": {
+      "prompt_rejected": 5,
+      "valid": 115
+    }
+  },
+  "P05_out_of_scope_status": {
+    "valid": 120
+  },
+  "P05_repeat": {
+    "area": {
+      "correct": 107,
+      "valid_layout": {
+        "PASS": 60
+      },
+      "violating_layout": {
+        "FAIL": 47,
+        "PASS": 12
+      }
+    },
+    "attempts": 120,
+    "conflicts": 5,
+    "engineering": {
+      "correct": 102,
+      "valid_layout": {
+        "PASS": 58,
+        "UNKNOWN": 2
+      },
+      "violating_layout": {
+        "FAIL": 44,
+        "PASS": 15
+      }
+    },
+    "status": {
+      "prompt_rejected": 1,
+      "valid": 119
+    }
+  },
+  "P13": {
+    "h196": {
+      "area": {
+        "correct": 18,
+        "valid_layout": {
+          "PASS": 12
+        },
+        "violating_layout": {
+          "FAIL": 6,
+          "PASS": 6
+        }
+      },
+      "attempts": 24,
+      "conflicts": 0,
+      "engineering": {
+        "correct": 17,
+        "valid_layout": {
+          "PASS": 11,
+          "UNKNOWN": 1
+        },
+        "violating_layout": {
+          "FAIL": 6,
+          "PASS": 6
+        }
+      },
+      "status": {
+        "valid": 24
+      }
+    },
+    "h198": {
+      "area": {
+        "correct": 17,
+        "valid_layout": {
+          "PASS": 12
+        },
+        "violating_layout": {
+          "FAIL": 5,
+          "PASS": 7
+        }
+      },
+      "attempts": 24,
+      "conflicts": 1,
+      "engineering": {
+        "correct": 16,
+        "valid_layout": {
+          "PASS": 12
+        },
+        "violating_layout": {
+          "FAIL": 4,
+          "PASS": 8
+        }
+      },
+      "status": {
+        "valid": 24
+      }
+    },
+    "h199": {
+      "area": {
+        "correct": 14,
+        "valid_layout": {
+          "PASS": 12
+        },
+        "violating_layout": {
+          "FAIL": 2,
+          "PASS": 9
+        }
+      },
+      "attempts": 24,
+      "conflicts": 1,
+      "engineering": {
+        "correct": 14,
+        "valid_layout": {
+          "PASS": 12
+        },
+        "violating_layout": {
+          "FAIL": 2,
+          "PASS": 9
+        }
+      },
+      "status": {
+        "prompt_rejected": 1,
+        "valid": 23
+      }
+    },
+    "h215": {
+      "area": {
+        "correct": 17,
+        "valid_layout": {
+          "PASS": 12
+        },
+        "violating_layout": {
+          "FAIL": 5,
+          "PASS": 7
+        }
+      },
+      "attempts": 24,
+      "conflicts": 0,
+      "engineering": {
+        "correct": 17,
+        "valid_layout": {
+          "PASS": 12
+        },
+        "violating_layout": {
+          "FAIL": 5,
+          "PASS": 7
+        }
+      },
+      "status": {
+        "valid": 24
+      }
+    }
+  },
+  "P13_increase_neighbor": {
+    "both_correct": 15,
+    "both_wrong": 5,
+    "improved": 2,
+    "worsened": 2
+  },
+  "area_flips_layouts": 13,
+  "area_misses_with_exceed_wording": 30,
+  "file_false_accepts_by_area_verdict": {
+    "FAIL": 9,
+    "PASS": 30
+  },
+  "loss_at_least_three_percent": {
+    "area": {
+      "correct": 31,
+      "valid_layout": {},
+      "violating_layout": {
+        "FAIL": 31,
+        "PASS": 9
+      }
+    },
+    "attempts": 42,
+    "conflicts": 6,
+    "engineering": {
+      "correct": 25,
+      "valid_layout": {},
+      "violating_layout": {
+        "FAIL": 25,
+        "PASS": 14,
+        "UNKNOWN": 1
+      }
+    },
+    "status": {
+      "prompt_rejected": 2,
+      "valid": 40
+    }
+  },
+  "pooled": {
+    "area": {
+      "correct": 203,
+      "valid_layout": {
+        "PASS": 120
+      },
+      "violating_layout": {
+        "FAIL": 83,
+        "PASS": 31
+      }
+    },
+    "attempts": 240,
+    "conflicts": 12,
+    "engineering": {
+      "correct": 192,
+      "valid_layout": {
+        "PASS": 118,
+        "UNKNOWN": 2
+      },
+      "violating_layout": {
+        "FAIL": 74,
+        "PASS": 39,
+        "UNKNOWN": 1
+      }
+    },
+    "status": {
+      "prompt_rejected": 6,
+      "valid": 234
+    }
+  },
+  "pooled_six_check_reduction": {
+    "correct": 199,
+    "valid_layout": {
+      "PASS": 116,
+      "UNKNOWN": 4
+    },
+    "violating_layout": {
+      "FAIL": 83,
+      "PASS": 29,
+      "UNKNOWN": 2
+    }
+  }
+}
