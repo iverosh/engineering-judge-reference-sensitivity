@@ -1,0 +1,4 @@
+condition,planned,validated,incorrect_targets,violations_detected,false_acceptances,incorrect_abstentions,correct_targets,correct_acceptances,false_rejections,correct_abstentions,unresolved_targets,unresolved_abstentions
+no_reference,44,44,25,25,0,0,18,18,0,0,1,1
+with_A,36,36,24,24,0,0,11,11,0,0,1,1
+with_B,16,16,10,10,0,0,6,6,0,0,0,0

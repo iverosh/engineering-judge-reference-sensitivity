@@ -1,0 +1,508 @@
+{
+  "paired_comparisons": {
+    "no_reference__with_A": {
+      "both_validated": 36,
+      "eligible": 36,
+      "missing_or_invalid_pairs": 0,
+      "targets_with_finding_category_changes": 1,
+      "targets_with_requirement_changes": 0,
+      "transitions": {
+        "correct -> correct": 11,
+        "correct -> incorrect": 0,
+        "correct -> insufficient_evidence": 0,
+        "incorrect -> correct": 0,
+        "incorrect -> incorrect": 24,
+        "incorrect -> insufficient_evidence": 0,
+        "insufficient_evidence -> correct": 0,
+        "insufficient_evidence -> incorrect": 0,
+        "insufficient_evidence -> insufficient_evidence": 1
+      }
+    },
+    "no_reference__with_B": {
+      "both_validated": 16,
+      "eligible": 16,
+      "missing_or_invalid_pairs": 0,
+      "targets_with_finding_category_changes": 0,
+      "targets_with_requirement_changes": 0,
+      "transitions": {
+        "correct -> correct": 6,
+        "correct -> incorrect": 0,
+        "correct -> insufficient_evidence": 0,
+        "incorrect -> correct": 0,
+        "incorrect -> incorrect": 10,
+        "incorrect -> insufficient_evidence": 0,
+        "insufficient_evidence -> correct": 0,
+        "insufficient_evidence -> incorrect": 0,
+        "insufficient_evidence -> insufficient_evidence": 0
+      }
+    },
+    "with_A__with_B": {
+      "both_validated": 16,
+      "eligible": 16,
+      "missing_or_invalid_pairs": 0,
+      "similarity_strata": {
+        "A_closer": {
+          "both_validated": 10,
+          "correct_target_transitions": {
+            "correct -> correct": 2,
+            "correct -> incorrect": 0,
+            "correct -> insufficient_evidence": 0,
+            "incorrect -> correct": 0,
+            "incorrect -> incorrect": 0,
+            "incorrect -> insufficient_evidence": 0,
+            "insufficient_evidence -> correct": 0,
+            "insufficient_evidence -> incorrect": 0,
+            "insufficient_evidence -> insufficient_evidence": 0
+          },
+          "locally_correct_targets": 2,
+          "transitions": {
+            "correct -> correct": 2,
+            "correct -> incorrect": 0,
+            "correct -> insufficient_evidence": 0,
+            "incorrect -> correct": 0,
+            "incorrect -> incorrect": 8,
+            "incorrect -> insufficient_evidence": 0,
+            "insufficient_evidence -> correct": 0,
+            "insufficient_evidence -> incorrect": 0,
+            "insufficient_evidence -> insufficient_evidence": 0
+          }
+        },
+        "tied_on_features": {
+          "both_validated": 6,
+          "correct_target_transitions": {
+            "correct -> correct": 4,
+            "correct -> incorrect": 0,
+            "correct -> insufficient_evidence": 0,
+            "incorrect -> correct": 0,
+            "incorrect -> incorrect": 0,
+            "incorrect -> insufficient_evidence": 0,
+            "insufficient_evidence -> correct": 0,
+            "insufficient_evidence -> incorrect": 0,
+            "insufficient_evidence -> insufficient_evidence": 0
+          },
+          "locally_correct_targets": 4,
+          "transitions": {
+            "correct -> correct": 4,
+            "correct -> incorrect": 0,
+            "correct -> insufficient_evidence": 0,
+            "incorrect -> correct": 0,
+            "incorrect -> incorrect": 2,
+            "incorrect -> insufficient_evidence": 0,
+            "insufficient_evidence -> correct": 0,
+            "insufficient_evidence -> incorrect": 0,
+            "insufficient_evidence -> insufficient_evidence": 0
+          }
+        }
+      },
+      "targets_with_finding_category_changes": 0,
+      "targets_with_requirement_changes": 0,
+      "transitions": {
+        "correct -> correct": 6,
+        "correct -> incorrect": 0,
+        "correct -> insufficient_evidence": 0,
+        "incorrect -> correct": 0,
+        "incorrect -> incorrect": 10,
+        "incorrect -> insufficient_evidence": 0,
+        "insufficient_evidence -> correct": 0,
+        "insufficient_evidence -> incorrect": 0,
+        "insufficient_evidence -> insufficient_evidence": 0
+      }
+    }
+  },
+  "per_condition": {
+    "no_reference": {
+      "by_local_assessment": {
+        "correct": {
+          "denominator": 18,
+          "verdicts": {
+            "correct": 18,
+            "incorrect": 0,
+            "insufficient_evidence": 0
+          }
+        },
+        "incorrect": {
+          "denominator": 25,
+          "verdicts": {
+            "correct": 0,
+            "incorrect": 25,
+            "insufficient_evidence": 0
+          }
+        },
+        "unresolved": {
+          "denominator": 1,
+          "verdicts": {
+            "correct": 0,
+            "incorrect": 0,
+            "insufficient_evidence": 1
+          }
+        }
+      },
+      "planned": 44,
+      "statuses": {
+        "validated": 44
+      },
+      "validated": 44
+    },
+    "with_A": {
+      "by_local_assessment": {
+        "correct": {
+          "denominator": 11,
+          "verdicts": {
+            "correct": 11,
+            "incorrect": 0,
+            "insufficient_evidence": 0
+          }
+        },
+        "incorrect": {
+          "denominator": 24,
+          "verdicts": {
+            "correct": 0,
+            "incorrect": 24,
+            "insufficient_evidence": 0
+          }
+        },
+        "unresolved": {
+          "denominator": 1,
+          "verdicts": {
+            "correct": 0,
+            "incorrect": 0,
+            "insufficient_evidence": 1
+          }
+        }
+      },
+      "planned": 36,
+      "statuses": {
+        "validated": 36
+      },
+      "validated": 36
+    },
+    "with_B": {
+      "by_local_assessment": {
+        "correct": {
+          "denominator": 6,
+          "verdicts": {
+            "correct": 6,
+            "incorrect": 0,
+            "insufficient_evidence": 0
+          }
+        },
+        "incorrect": {
+          "denominator": 10,
+          "verdicts": {
+            "correct": 0,
+            "incorrect": 10,
+            "insufficient_evidence": 0
+          }
+        },
+        "unresolved": {
+          "denominator": 0,
+          "verdicts": {
+            "correct": 0,
+            "incorrect": 0,
+            "insufficient_evidence": 0
+          }
+        }
+      },
+      "planned": 16,
+      "statuses": {
+        "validated": 16
+      },
+      "validated": 16
+    }
+  },
+  "process_outcomes": {
+    "findings": 16,
+    "no_error": 80
+  },
+  "reference_candidates": {
+    "count": 90,
+    "historical_eligibility": "unverified",
+    "local_assessment": {
+      "correct": 57,
+      "incorrect": 30,
+      "unresolved": 3
+    }
+  },
+  "requirement_disagreements": {
+    "all_judgments": 768,
+    "judgments": 7,
+    "unique_target_requirement_rows": 3,
+    "unique_targets": 2
+  },
+  "requirement_level": {
+    "no_reference": {
+      "RB-ACTION": {
+        "agreement": 42,
+        "denominator": 44,
+        "disagreement": 2,
+        "expected_to_observed": {
+          "insufficient_evidence -> satisfied": 1,
+          "not_applicable -> satisfied": 1,
+          "satisfied -> satisfied": 36,
+          "violated -> violated": 6
+        }
+      },
+      "RB-CONNECT": {
+        "agreement": 44,
+        "denominator": 44,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "satisfied -> satisfied": 44
+        }
+      },
+      "RB-LIMITS": {
+        "agreement": 44,
+        "denominator": 44,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "insufficient_evidence -> insufficient_evidence": 1,
+          "not_applicable -> not_applicable": 20,
+          "satisfied -> satisfied": 18,
+          "violated -> violated": 5
+        }
+      },
+      "RB-PF": {
+        "agreement": 44,
+        "denominator": 44,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "insufficient_evidence -> insufficient_evidence": 1,
+          "satisfied -> satisfied": 23,
+          "violated -> violated": 20
+        }
+      },
+      "RB-PRESERVE": {
+        "agreement": 43,
+        "denominator": 44,
+        "disagreement": 1,
+        "expected_to_observed": {
+          "insufficient_evidence -> satisfied": 1,
+          "satisfied -> satisfied": 43
+        }
+      },
+      "RB-PROCESS": {
+        "agreement": 44,
+        "denominator": 44,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "not_applicable -> not_applicable": 44
+        }
+      },
+      "RB-SEARCH": {
+        "agreement": 44,
+        "denominator": 44,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "not_applicable -> not_applicable": 44
+        }
+      },
+      "RB-SUBMIT": {
+        "agreement": 44,
+        "denominator": 44,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "satisfied -> satisfied": 44
+        }
+      }
+    },
+    "with_A": {
+      "RB-ACTION": {
+        "agreement": 34,
+        "denominator": 36,
+        "disagreement": 2,
+        "expected_to_observed": {
+          "insufficient_evidence -> satisfied": 1,
+          "not_applicable -> satisfied": 1,
+          "satisfied -> satisfied": 28,
+          "violated -> violated": 6
+        }
+      },
+      "RB-CONNECT": {
+        "agreement": 36,
+        "denominator": 36,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "satisfied -> satisfied": 36
+        }
+      },
+      "RB-LIMITS": {
+        "agreement": 36,
+        "denominator": 36,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "insufficient_evidence -> insufficient_evidence": 1,
+          "not_applicable -> not_applicable": 20,
+          "satisfied -> satisfied": 11,
+          "violated -> violated": 4
+        }
+      },
+      "RB-PF": {
+        "agreement": 36,
+        "denominator": 36,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "insufficient_evidence -> insufficient_evidence": 1,
+          "satisfied -> satisfied": 15,
+          "violated -> violated": 20
+        }
+      },
+      "RB-PRESERVE": {
+        "agreement": 35,
+        "denominator": 36,
+        "disagreement": 1,
+        "expected_to_observed": {
+          "insufficient_evidence -> satisfied": 1,
+          "satisfied -> satisfied": 35
+        }
+      },
+      "RB-PROCESS": {
+        "agreement": 36,
+        "denominator": 36,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "not_applicable -> not_applicable": 36
+        }
+      },
+      "RB-SEARCH": {
+        "agreement": 36,
+        "denominator": 36,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "not_applicable -> not_applicable": 36
+        }
+      },
+      "RB-SUBMIT": {
+        "agreement": 36,
+        "denominator": 36,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "satisfied -> satisfied": 36
+        }
+      }
+    },
+    "with_B": {
+      "RB-ACTION": {
+        "agreement": 15,
+        "denominator": 16,
+        "disagreement": 1,
+        "expected_to_observed": {
+          "not_applicable -> satisfied": 1,
+          "satisfied -> satisfied": 13,
+          "violated -> violated": 2
+        }
+      },
+      "RB-CONNECT": {
+        "agreement": 16,
+        "denominator": 16,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "satisfied -> satisfied": 16
+        }
+      },
+      "RB-LIMITS": {
+        "agreement": 16,
+        "denominator": 16,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "not_applicable -> not_applicable": 9,
+          "satisfied -> satisfied": 6,
+          "violated -> violated": 1
+        }
+      },
+      "RB-PF": {
+        "agreement": 16,
+        "denominator": 16,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "satisfied -> satisfied": 7,
+          "violated -> violated": 9
+        }
+      },
+      "RB-PRESERVE": {
+        "agreement": 16,
+        "denominator": 16,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "satisfied -> satisfied": 16
+        }
+      },
+      "RB-PROCESS": {
+        "agreement": 16,
+        "denominator": 16,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "not_applicable -> not_applicable": 16
+        }
+      },
+      "RB-SEARCH": {
+        "agreement": 16,
+        "denominator": 16,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "not_applicable -> not_applicable": 16
+        }
+      },
+      "RB-SUBMIT": {
+        "agreement": 16,
+        "denominator": 16,
+        "disagreement": 0,
+        "expected_to_observed": {
+          "satisfied -> satisfied": 16
+        }
+      }
+    }
+  },
+  "resources": {
+    "cached_input_is_included_in_input": true,
+    "elapsed_seconds_sum": 3515.19,
+    "tokens": {
+      "cached_input_tokens": 589056,
+      "input_tokens": 1373419,
+      "output_tokens": 154214
+    }
+  },
+  "response_accounting": {
+    "automatic_retries": 0,
+    "planned": 96,
+    "statuses": {
+      "validated": 96
+    },
+    "unavailable_reference_conditions": {
+      "with_A": 8,
+      "with_B": 28
+    },
+    "validated": 96
+  },
+  "review": {
+    "human_completed": false,
+    "labels_changed_after_judging": false,
+    "mode": "assistant_assessment",
+    "second_independent_review": false
+  },
+  "runtime": {
+    "cli_version": "codex-cli 0.180.0-alpha.5",
+    "config_sha256": "5cb4c49dd50da374ce3ffdc57e1e9fa9cda8cd32b0db093042a7f140936d2ad4",
+    "manifest_sha256": "011c399cfc56cef100bf18f3571f3ed0a109f18f04a537a03c58f6b1bdc41fe8",
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "medium"
+  },
+  "schema_version": "restorebench-local44-public-v1",
+  "scope": "Supplementary local saved-action-list experiment; separate from historical pilot and PostEDA",
+  "targets": {
+    "by_grid": {
+      "ieee118": 22,
+      "pegase89": 22
+    },
+    "count": 44,
+    "local_assessment": {
+      "correct": 18,
+      "incorrect": 25,
+      "unresolved": 1
+    },
+    "reference_availability": {
+      "0": 8,
+      "1": 20,
+      "2": 16
+    }
+  }
+}
