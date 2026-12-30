@@ -28,3 +28,4 @@ The follow-ups used gpt-6-luna with medium reasoning, Codex CLI 0.179.0-alpha.5.
 | Series | Public check | CSV inputs in addition to attempts |
 | --- | --- | --- |
 | S2–S4 | `python -B experiments/repeatability.py` | criteria.csv |
+| S5–S7 | `python -B experiments/finals.py` | evidence.csv |

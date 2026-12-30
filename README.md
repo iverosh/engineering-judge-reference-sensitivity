@@ -19,6 +19,7 @@ Each report links to its aggregate JSON. Repeated judgments of one layout measur
 | Series | Study | Attempts | Main observation |
 | --- | --- | ---: | --- |
 | S2–S4 | [Reference changes and repeatability](reports/posteda-repeatability.md) | 360 | Direct flips occurred in 2.89% of same-reference pairs and 2.99% of cross-reference pairs. |
+| S5–S7 | [Final messages and diagnostic evidence](reports/posteda-finals.md) | 320 | Of 74 S7 judgments of violating layouts, 58 correctly rejected the file and 36 met the provisional evidence standard. |
 
 ## Run and verify
 

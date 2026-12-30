@@ -23,3 +23,5 @@ These entries describe work originally performed in the private Industrial Agent
 Future research PRs include a report in `reports/` and a dated entry in this section. The entry becomes part of the project record when the PR merges into `main`.
 
 - 2026-12-30 · Ivan · [Reference changes and repeatability](reports/posteda-repeatability.md) (S2–S4). Direct flips occurred in 2.89% of same-reference pairs and 2.99% of cross-reference pairs. [Aggregate counts](results/posteda-repeatability.json).
+
+- 2026-12-30 · Ivan · [Final messages and diagnostic evidence](reports/posteda-finals.md) (S5–S7). Of 74 S7 judgments of violating layouts, 58 correctly rejected the file and 36 met the provisional evidence standard. [Aggregate counts](results/posteda-finals.json).
