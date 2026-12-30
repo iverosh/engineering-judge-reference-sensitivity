@@ -8,9 +8,17 @@ A judge evaluates the same target under three conditions: no reference (N), refe
 
 ## Results
 
-In the completed PostEDA experiment, all six judge sessions returned valid responses. The overall engineering verdict stayed the same across the primary reference swap. A second swap also left the verdict unchanged, with differences in the reference's source conditions that limit the comparison. Each condition was sampled once per target. These observations describe the pilot cases.
+In the original PostEDA pilot, all six judge sessions returned valid responses. The overall engineering verdict stayed the same across the primary reference swap. A second swap also left the verdict unchanged, with differences in the reference's source conditions that limit the comparison. Each condition was sampled once per target. These observations describe the pilot cases.
 
 The [experiment report](reports/posteda-reference-swap.md) gives the denominators and explains why the second swap is supplementary. [Research status](STATUS.md) records the contributions from IAB and the state of the RestoreBench work.
+
+### PostEDA follow-ups
+
+Each report links to its aggregate JSON. Repeated judgments of one layout measure variability and do not increase the number of independent tasks.
+
+| Series | Study | Attempts | Main observation |
+| --- | --- | ---: | --- |
+| S2–S4 | [Reference changes and repeatability](reports/posteda-repeatability.md) | 360 | Direct flips occurred in 2.89% of same-reference pairs and 2.99% of cross-reference pairs. |
 
 ## Run and verify
 
@@ -18,4 +26,4 @@ The [experiment report](reports/posteda-reference-swap.md) gives the denominator
 - [Aggregate PostEDA results](results/posteda-summary.json)
 - [Research status and merged updates](STATUS.md)
 
-The original traces, judge responses, and reviewer annotations are access-restricted. The experiment code can replay the archived protocol with the original snapshot and the documented CLI version.
+The original traces, judge responses, and reviewer annotations are access-restricted. The pilot code can replay the archived protocol with the original snapshot and the documented CLI version.
